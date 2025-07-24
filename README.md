@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @Mack437
-- 👀 I’m interested in coding 
-- 🌱 I’m currently learning math
-- 💞️ I’m looking to collaborate on with you
+- 👀 I’m interested in Networking 
+- 🌱 I’m currently learning about Network infrastructure
 
 <!---
 Mack437/Mack437 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
